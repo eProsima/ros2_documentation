@@ -97,6 +97,7 @@ extensions = [
     'pagefind_meta',
     'showmeta',
     'ros_related_articles',
+    'sphinx_design',
 ]
 
 
