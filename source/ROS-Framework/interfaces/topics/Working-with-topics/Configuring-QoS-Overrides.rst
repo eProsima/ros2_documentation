@@ -454,6 +454,6 @@ Related articles:
 
 * :doc:`About Quality of Service settings <../About-Quality-of-Service-Settings>`
 * :doc:`Using quality-of-service settings for lossy networks — tutorial <Quality-of-Service>`
-* :doc:`Overriding QoS policies for recording and playback </Developer-Tools/Debugging/Testing/Overriding-QoS-Policies-For-Recording-And-Playback>`
+* :doc:`Overriding QoS policies for recording and playback <../../../../Developer-Tools/Debugging/Testing/Overriding-QoS-Policies-For-Recording-And-Playback>`
 
 .. ros-related-articles::
