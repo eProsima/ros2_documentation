@@ -23,10 +23,6 @@ Iron Irwini (``iron``)
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 .. short-description::
   *Iron Irwini* is the ninth release of ROS 2.
 

@@ -29,10 +29,6 @@ Installing from the snapshot repository
 
    Snapshots are only available for :ref:`Long Term Support (LTS) releases <list_of_distributions>` on Ubuntu.
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

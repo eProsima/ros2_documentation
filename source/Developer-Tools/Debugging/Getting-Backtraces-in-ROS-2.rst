@@ -27,10 +27,6 @@ Getting Backtraces in ROS 2 - how-to
 
 **Time:** 15 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

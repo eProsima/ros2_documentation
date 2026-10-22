@@ -30,10 +30,6 @@ Creating a content filtering subscription — tutorial
 
 **Time:** 15 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Overview
 --------
 

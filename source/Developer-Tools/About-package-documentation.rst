@@ -21,10 +21,6 @@ Package documentation
 
    Package-documentation/Documenting-a-ROS-2-Package
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

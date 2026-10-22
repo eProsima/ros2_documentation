@@ -23,10 +23,6 @@ Using Marker Points and Lines (C++) - tutorial
 
 **Time:** 15 Minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 .. note::
 
    This tutorial assumes that you have completed :doc:`Learning about data visualization <../Marker-Sending-Basic-Shapes/Marker-Sending-Basic-Shapes>`, and that you are comfortable writing ROS 2 C++ nodes and building packages with ``colcon``.

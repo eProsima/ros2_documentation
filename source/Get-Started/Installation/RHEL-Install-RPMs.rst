@@ -22,10 +22,6 @@ Installing on RHEL / Fedora (RPM packages) - how-to
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 RPM packages for ROS 2 {DISTRO_TITLE_FULL} are currently available for RHEL 10 and supported Fedora releases.
 The supported Fedora version depends on the ROS distribution and may change over time.
 Before installing, check the target platforms listed on your distribution's page in :doc:`Distributions <../../Releases>`.
@@ -52,9 +48,10 @@ Set locale
 Enable required repositories
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. tabs::
+.. tab-set::
 
-  .. group-tab:: RHEL
+  .. tab-item:: RHEL
+    :sync: RHEL
 
     You will need to enable the EPEL repositories and the CodeReady Builder (CRB) repository:
 
@@ -74,7 +71,8 @@ Enable required repositories
        $ export ROS_APT_SOURCE_VERSION=$(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/ros-infrastructure/ros-apt-source/releases/latest | awk -F/ '{print $NF}')
        $ sudo dnf install "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-release-${ROS_APT_SOURCE_VERSION}-1.el.noarch.rpm"
 
-  .. group-tab:: Fedora
+  .. tab-item:: Fedora
+    :sync: Fedora
 
     Download the ``ros2-release`` package and install it:
 

@@ -25,10 +25,6 @@ Debugging
    Debugging/Building-ROS-2-with-Tracing
    Debugging/About-testing
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

@@ -34,10 +34,6 @@ Contributing to ROS
    Contributing/Triaging-an-issue
    Contributing/Reporting-an-issue
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

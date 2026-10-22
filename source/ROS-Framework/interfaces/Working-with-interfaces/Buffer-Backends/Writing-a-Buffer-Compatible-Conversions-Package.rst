@@ -26,10 +26,6 @@ backends.
 
 **Time:** 30+ minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Introduction
 ------------
 

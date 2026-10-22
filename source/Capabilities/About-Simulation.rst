@@ -22,10 +22,6 @@ Simulation
    Simulation/URDF/URDF-Main
    Simulation/dummy-robot/dummy-robot-demo
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

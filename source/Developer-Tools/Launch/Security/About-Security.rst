@@ -35,10 +35,6 @@ ROS 2 Security
    Security-on-Two
    Access-Controls
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Overview
 --------
 

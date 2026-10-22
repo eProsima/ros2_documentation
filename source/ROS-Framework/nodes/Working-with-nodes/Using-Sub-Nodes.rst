@@ -22,10 +22,6 @@ Using Subordinate Nodes (C++) — tutorial
 
 **Time:** 10 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

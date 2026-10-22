@@ -23,10 +23,6 @@ Visualization
    Visualization/About-RQt
    Visualization/Rqtbag/Create-An-Rqtbag-Plugin
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

@@ -29,10 +29,6 @@ Using event handlers - tutorial
 
 **Time:** 15 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Background
 ----------
 

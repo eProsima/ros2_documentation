@@ -19,10 +19,6 @@ Learning about CLI logging - tutorial
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 
@@ -169,17 +165,10 @@ ROS needs an entry point to ensure that ``ros2 run`` can start your node by name
 You need to build the package to install the new entry point, then source the workspace overlay so that ``ros2 run`` can find it.
 To do this, navigate to the root of your workspace, then run the following:
 
-.. tabs::
+.. tab-set::
 
-  .. group-tab:: Linux
-
-    .. code-block:: console
-
-      $ cd ~/ros2_ws
-      $ colcon build --packages-select battery_logging
-      $ source install/setup.bash
-
-  .. group-tab:: macOS
+  .. tab-item:: Linux
+    :sync: Linux
 
     .. code-block:: console
 
@@ -187,7 +176,17 @@ To do this, navigate to the root of your workspace, then run the following:
       $ colcon build --packages-select battery_logging
       $ source install/setup.bash
 
-  .. group-tab:: Windows
+  .. tab-item:: macOS
+    :sync: macOS
+
+    .. code-block:: console
+
+      $ cd ~/ros2_ws
+      $ colcon build --packages-select battery_logging
+      $ source install/setup.bash
+
+  .. tab-item:: Windows
+    :sync: Windows
 
     .. code-block:: console
 

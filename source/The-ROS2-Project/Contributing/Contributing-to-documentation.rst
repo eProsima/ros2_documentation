@@ -28,10 +28,6 @@ Contributing to documentation
    Documentation/Creating-or-updating-documentation
    Documentation/Documentation-guidelines
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

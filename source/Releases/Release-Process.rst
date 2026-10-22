@@ -16,10 +16,6 @@ Development process for a release
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 .. short-description::
   Each ROS 2 distribution goes through a process of development more than a year long that begins prior to the release of the previous distribution.
   This article provides a high-level view of this development process.

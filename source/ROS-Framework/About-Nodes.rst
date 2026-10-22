@@ -30,10 +30,6 @@ Nodes
    nodes/About-Composition
    nodes/Working-with-nodes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

@@ -24,10 +24,6 @@ Recording and playing back data - tutorial
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 
@@ -78,23 +74,26 @@ Run the ``/turtlesim`` and ``/teleop_turtle`` nodes before recording keyboard in
 
 #. Open a new terminal and create a directory to store recordings:
 
-   .. tabs::
+   .. tab-set::
 
-       .. group-tab:: Linux
-
-           .. code-block:: console
-
-               $ mkdir bag_files
-               $ cd bag_files
-
-       .. group-tab:: macOS
+       .. tab-item:: Linux
+           :sync: Linux
 
            .. code-block:: console
 
                $ mkdir bag_files
                $ cd bag_files
 
-       .. group-tab:: Windows
+       .. tab-item:: macOS
+           :sync: macOS
+
+           .. code-block:: console
+
+               $ mkdir bag_files
+               $ cd bag_files
+
+       .. tab-item:: Windows
+           :sync: Windows
 
            .. code-block:: console
 

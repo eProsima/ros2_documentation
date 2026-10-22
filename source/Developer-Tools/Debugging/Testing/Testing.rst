@@ -22,10 +22,6 @@ Testing with pre-release binaries
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 
 Many ROS packages are provided as pre-built binaries.
 Usually, you will get the released version of binaries when following :doc:`../../../Get-Started/Installation`.
@@ -93,16 +89,18 @@ For RHEL and Fedora you can install binary packages from the **ros-testing** rep
 
 2. Enable testing and disable main repository:
 
-   .. tabs::
+   .. tab-set::
 
-     .. group-tab:: RHEL
+     .. tab-item:: RHEL
+       :sync: RHEL
 
        .. code-block:: console
 
           $ sudo dnf config-manager --set-enabled ros2-testing
           $ sudo dnf config-manager --set-disabled ros2
 
-     .. group-tab:: Fedora
+     .. tab-item:: Fedora
+       :sync: Fedora
 
        .. code-block:: console
 
@@ -123,16 +121,18 @@ For RHEL and Fedora you can install binary packages from the **ros-testing** rep
 
 5. Once you are finished testing, you can switch back to the normal repository by re-enabling the main repository:
 
-   .. tabs::
+   .. tab-set::
 
-     .. group-tab:: RHEL
+     .. tab-item:: RHEL
+       :sync: RHEL
 
        .. code-block:: console
 
           $ sudo dnf config-manager --set-disabled ros2-testing
           $ sudo dnf config-manager --set-enabled ros2
 
-     .. group-tab:: Fedora
+     .. tab-item:: Fedora
+       :sync: Fedora
 
        .. code-block:: console
 
@@ -164,15 +164,17 @@ These packaging jobs produce archives with pre-built binaries that can be downlo
 
 5. To use the binary archive installation, source the ``setup.*`` file that can be found in the root of the archive.
 
-   .. tabs::
+   .. tab-set::
 
-     .. group-tab:: Ubuntu Linux and RHEL
+     .. tab-item:: Ubuntu Linux and RHEL
+       :sync: Ubuntu Linux and RHEL
 
        .. code-block:: console
 
           $ source path/to/extracted/archive/setup.bash
 
-     .. group-tab:: Windows
+     .. tab-item:: Windows
+       :sync: Windows
 
        .. code-block:: console
 

@@ -37,10 +37,6 @@ Node management
    Launch/Discovery-Server/Discovery-Server
    Launch/Security/About-Security
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 A ROS 2 system typically consists of many nodes running across many different processes (and even different machines).
 While it is possible to manually start each of these nodes, it gets cumbersome quite quickly.
 

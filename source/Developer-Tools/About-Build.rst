@@ -42,10 +42,6 @@ Builds
    Build/Building-Realtime-rt_preempt-kernel-for-ROS-2/Building-Realtime-rt_preempt-kernel-for-ROS-2
    Build/Building-ROS2-Package-with-eclipse-2021-06/Building-ROS2-Package-with-eclipse-2021-06
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Summary
 -------
 

@@ -23,10 +23,6 @@ Jazzy Jalisco (``jazzy``)
    :order: area, contentType, experience
    :labels: area=Area, contentType=Content type, experience=Level
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 .. short-description::
   *Jazzy Jalisco* is the tenth release of ROS 2.
 

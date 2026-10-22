@@ -27,10 +27,6 @@ Wait for acknowledgment — tutorial
 
 **Time:** 10 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Overview
 --------
 

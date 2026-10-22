@@ -27,10 +27,6 @@ Configure action introspection — tutorial
 
 **Time:** 15 minutes
 
-.. contents:: Contents
-   :depth: 2
-   :local:
-
 Overview
 --------
 
