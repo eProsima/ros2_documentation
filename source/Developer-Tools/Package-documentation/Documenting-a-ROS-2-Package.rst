@@ -287,7 +287,7 @@ Any other value, or no value at all, is treated as ``federation``.
 
 The package's ``<description>`` is shown next to its name so that readers can see what the package does.
 
-For the list of allowed area values and how to choose them, see :doc:`/The-ROS2-Project/Contributing/Documentation/Documentation-guidelines`.
+For the list of allowed area values and how to choose them, see :doc:`../../The-ROS2-Project/Contributing/Documentation/Documentation-guidelines`.
 
 Further Reading
 ---------------
